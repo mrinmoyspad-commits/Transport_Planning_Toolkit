@@ -10,4 +10,6 @@ Scripts and utilities for timetable development, fleet allocation, route schedul
 - Operating-window and night-service logic.
 - Route and schedule variants.
 
-Check individual script notes for input data structure, scheduling assumptions, operating rules, and output format. Python-based scripts may use pandas and openpyxl.
+## Adding Scripts
+
+Check individual script notes for input data structure, scheduling assumptions, operating rules, dependencies and output format. Python-based scripts may use pandas and openpyxl.
