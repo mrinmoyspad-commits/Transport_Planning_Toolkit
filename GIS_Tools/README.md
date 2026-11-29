@@ -6,7 +6,7 @@ Scripts and utilities for automating GIS workflows, particularly within QGIS and
 
 | Tool | Description | Status |
 |---|---|---|
-| **TAZ_Delineation.py** | Interactive workflow for delineating road-separated population pieces from ward boundaries, building footprints and road layers, with optional exclusions and population allocation. | Upload pending |
+| [**TAZ_Delineation.py**](TAZ_Delineation.py) | Interactive workflow for delineating road-separated population pieces from ward boundaries, building footprints and road layers, with optional exclusions and population allocation. | Available |
 
 ## Workflows
 
@@ -25,18 +25,6 @@ Scripts intended for the QGIS Python Console should be run from within QGIS unle
 
 Requirements vary by script. Common dependencies include QGIS and its Python environment, and occasionally additional Python libraries.
 
-## Script Documentation Checklist
-
-Each script should ideally document:
-
-- Purpose and method.
-- QGIS version and dependencies.
-- Required input layers and fields.
-- Configurable settings.
-- Output files and layers.
-- Step-by-step run instructions.
-- Known limitations or validation checks.
-
 ## TAZ_Delineation
 
 **Filename:** `TAZ_Delineation.py`
@@ -47,4 +35,5 @@ Each script should ideally document:
 
 **Output:** `Road_Separated_Pieces` layer in a GeoPackage.
 
-**Note:** The script file itself still needs to be uploaded to this folder. This index entry documents the tool but does not mean the script has been committed.
+**Usage:** Open QGIS, select or load the required input layers as described in the script, then run the script in the QGIS Python Console.
+
