@@ -9,4 +9,8 @@ Utilities for cleaning, transforming, validating, and organizing datasets.
 - Batch processing.
 - Data restructuring and exports.
 
-Each script should explain its input files, expected columns or formats, processing steps, and output files. Common Python libraries may include pandas and openpyxl.
+## Adding Scripts
+
+For each script, document input files, expected columns or formats, processing steps, output files, dependencies and any assumptions.
+
+Common Python libraries may include pandas and openpyxl.
